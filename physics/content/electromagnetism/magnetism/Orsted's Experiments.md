@@ -1,1 +1,0 @@
-Orsted observed that a compass needle showed deflection when brought near a circuit. Orsted found that the needle pointed in the tangential direction to an imaginary circle. When iron fillings were scattered, it was found they aligned in circles too. Orsted concluded that it was due to a new force called the [[Magnetic Field]]

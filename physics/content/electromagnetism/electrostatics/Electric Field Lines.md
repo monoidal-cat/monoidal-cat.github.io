@@ -1,3 +1,0 @@
-[[Electric Field Lines]] are a way of visualising the [[Electric Field]].  These lines start at positive [[Electric Charge|charges]] and terminate at negative [[Electric Charge|charges]]. The direction of the line gives the field direction and the information about strenght is contained in density. In particular, if we agree to draw $\frac1{\epsilon_0}$ lines per coulumb, then at distance $r$ from the charge, $$\text{density of lines} = \frac{q/\epsilon_0}{4\pi r^2}=|\mathbf E|$$
-
-![[electric-field-lines.png]]

@@ -1,3 +1,0 @@
-Dieletrics are non-conducting substances that have negligible to no free charge carriers. Polar molecules are those that have permanent dipoles. In non-polar molecules, there is an *induced dipole*. When the induced dipole is proportional to [[Electric Field]] strength, the substance is called linear isotropic dielectric. The induced dipoles in non-polar molecules add up to give a net dipole.  
-
-In polar molecules, the dipoles are scattered due to thermal agitation in the absence of a [[Electric Field|field]]. When a field is applied, [[Electric Field|field]] align accordingly. The two factors - thermal [[Energy]] and potential [[Energy]] of the [[Electric Dipole]].

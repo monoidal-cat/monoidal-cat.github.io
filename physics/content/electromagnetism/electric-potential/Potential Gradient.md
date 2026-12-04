@@ -1,3 +1,0 @@
-The [[Electric Potential]] is related to the [[Electric Field]] by the relation $$\Delta V = -\int E\cdot dr$$
-Similarly, we can find the electric field given the potential using the [[Gradient]],$$E=-\nabla V$$
-The potential is easier to find sometimes because it is a scalar, as in the case of a [[Electric Dipole|dipole]]. Taking the partial derivatives, we can find the electric field. The above equation means that the electric field points in the direction of greatest decrease in potential.
