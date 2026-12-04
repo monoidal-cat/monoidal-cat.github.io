@@ -1,0 +1,3 @@
+In polar and non-polar molecules, there is a net [[Electric Dipole|dipole moment vector]] developed in the presence of an electric field as seen in [[Dielectric]]. 
+
+The dipole moment per unit volume is called polarisation and is denoted as $\mathbf{P}$. For linear isotropic [[Dielectric]]s, $$\mathbf{P}=\epsilon_{0}\chi_{e}\mathbf{E}$$where $\chi_{e}$ is the electric susceptibility of the dielectric medium.

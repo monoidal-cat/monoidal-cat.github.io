@@ -1,0 +1,3 @@
+We have dervied for [[Capacitors]] and [[Inductors]] the energy densities of the [[Electric Field]] and [[Magnetic Field]].
+$$u_{E}=\frac{\epsilon_{0}E^2}{2}\quad u_{B}=\frac{B^{2}}{2\mu_{0}}$$Hence from the relations seen in [[Electromagnetic Waves]], we have $$u_{T}=\epsilon_{0}E^{2}$$
+Poynting's vector is defined as $$\mathbf{S}=\frac{\mathbf{E}\times \mathbf{B}}{\mu_{0}}$$Its magnitude gives the energy density of the field times $c$ and its direction is the direction of propogation of the wave.
