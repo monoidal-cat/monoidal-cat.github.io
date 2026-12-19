@@ -46,9 +46,9 @@ p, h1, h2, h3, h4, h5, h6 {
 p {
   text-wrap: pretty;
 }
-h1, h2, h3, h4, h5, h6 {
+/*h1, h2, h3, h4, h5, h6 {
   text-wrap: balance;
-}
+}*/
 
 /*
   10. Create a root stacking context
@@ -198,6 +198,8 @@ header li::marker {
 .pri-nav ul{
 padding:0;
     list-style: none;
+    flex-direction: row;
+    gap: 1rem;
 }
 
 
@@ -208,4 +210,15 @@ padding:0
 
 .pri-nav a{
     text-decoration: none;
+    color: inherit;
+}
+
+.col{
+    color: var(--col-sup);
+    user-select: none;
+}
+
+a:not(h3 a){
+    text-decoration: underline;
+    color: var(--col-sup);
 }
