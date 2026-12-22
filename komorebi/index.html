@@ -1,0 +1,40 @@
+---
+title: Komorebi
+layout: main
+---
+
+<header class='center'>
+<h1>Komorebi</h1>
+<p class='subtitle'>(木漏れ日) - sunlight filtering through the leaves of trees.</p>
+<p> This is a place for me to write about things I like including mathematics, my views on society, books and many other topics. </p>
+<br><br><strong>COMING SOON!</strong>
+</header>
+
+
+
+<section class="categories">
+  {% assign categories = site.categories | sort %}
+
+  {% for category in categories %}
+    <div class="category">
+
+      <h2 id="{{ category[0] | slugify }}">
+        {{ category[0] }}
+        <span>({{ category[1].size }})</span>
+      </h2>
+
+      <ul>
+        {% assign posts = category[1] | sort: "date" | reverse %}
+
+        {% for post in posts %}
+          <li>
+            <a href="{{ post.url | relative_url }}"> {{ post.title }}           </a>            <time datetime="{{ post.date | date_to_xmlschema }}">
+              {{ post.date | date: "%d %B %Y" }}
+            </time>
+          </li>
+        {% endfor %}
+      </ul>
+
+    </div>
+  {% endfor %}
+</section>
